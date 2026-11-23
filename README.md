@@ -1,15 +1,13 @@
 # Tekrar hazır içerik kataloğu
 
-Bu klasör, Tekrar uygulamasının **Hazır İçerikler** ekranında gösterilen zikir ve terkiplerin kaynağıdır.
-İçerik düz JSON dosyalarıdır; **ayrı bir public GitHub reposunda** (önerilen ad: `hkilimci/tekrar-content`)
-tutulur ve GitHub Pages ile yayınlanır. Sunucu, veritabanı veya ücretli bir servis yoktur.
+Bu depo, Tekrar uygulamasının **Hazır İçerikler** ekranındaki zikir ve terkipleri GitHub Pages üzerinden sunar.
+[Canlı katalog manifesti](https://hkilimci.github.io/tekrar-content/manifest.json)
 
-> **Durum:** Bu klasör yayına hazırdır ama **henüz yayınlanmış değildir.** Uygulamalardaki adres
-> (`https://hkilimci.github.io/tekrar-content/`) yayın yapılana kadar yanıt vermez; o zamana kadar Hazır İçerikler
-> ekranı "yüklenemedi" durumunu gösterir. Yayın adımları aşağıda.
->
-> Dosyalardaki dinî metinler **örnektir ve şemayı göstermek içindir.** Yayınlamadan önce Arapça metin, okunuş,
-> anlam ve kaynakların bilen biri tarafından gözden geçirilmesi gerekir.
+## Metin kaynakları
+
+- Namaz sonrası istiğfar ve tesbihatın adımları iki ayrı rivayete dayanır. [Sahîh-i Müslim 591](https://sunnah.com/muslim:591) · [Sahîh-i Müslim 597a](https://sunnah.com/muslim:597a)
+- Kısa salavat, Buhârî’deki salât duasının başlangıcıdır. Günlük terkipteki 100’er tekrar uygulamanın önerdiği hedeflerdir. [Sahîh-i Buhârî 6357](https://sunnah.com/bukhari:6357)
+- Kelime-i tevhid Muhammed sûresinin 19. âyetinde geçer. İhlâs kaydı sûrenin dört âyetini içerir. [Muhammed 47/19](https://kuran.diyanet.gov.tr/tefsir/Muhammed-suresi/4564/19-ayet-tefsiri) · [İhlâs 112](https://kuran.diyanet.gov.tr/tefsir/sure/112)
 
 ```
 tekrar-content/

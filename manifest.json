@@ -1,8 +1,8 @@
 {
   "format": "app.tekrar.catalog",
   "schemaVersion": 1,
-  "contentVersion": 1,
-  "updatedAt": "2026-11-22T00:00:00Z",
+  "contentVersion": 2,
+  "updatedAt": "2026-11-23T10:14:45Z",
   "categories": [
     {
       "id": "tesbihat",
@@ -40,13 +40,13 @@
   "files": {
     "dhikrs": {
       "path": "dhikrs.json",
-      "bytes": 4054,
-      "sha256": "e69a17d57733e598896bb0fd60e233e53009acc7edade6fc7a6924a72cde868c"
+      "bytes": 4239,
+      "sha256": "abd5267876335d401b842f6011f4d7305f8a1cad2eda705f346652b878701ee9"
     },
     "routines": {
       "path": "routines.json",
-      "bytes": 1101,
-      "sha256": "d944e0bc5b3fe82e858ec878605b1709494371a26320ca02e6793bcbb0f006ac"
+      "bytes": 1297,
+      "sha256": "cc4a01915bb6e5768b788c70932ed5950671892f93e80def310184089ae3f363"
     }
   }
 }

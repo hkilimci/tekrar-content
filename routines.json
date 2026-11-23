@@ -3,10 +3,10 @@
     {
       "id": "routine.namaz-sonrasi-tesbihat",
       "name": "Namaz sonrası tesbihat",
-      "description": "Farz namazların ardından okunan kısa tesbihat.",
+      "description": "Farz namazdan sonra üç istiğfar ve ardından 33 tesbih, 33 hamd, 33 tekbir ve bir tevhid cümlesi. İki rivayetten seçilmiş kısa bir terkip.",
       "category": "tesbihat",
       "language": "tr",
-      "source": "Müslim, Mesâcid 135 ve 146",
+      "source": "Müslim, Mesâcid, 135 (591) ve 146 (597a)",
       "steps": [
         { "dhikrId": "dhikr.estagfirullah", "targetCount": 3 },
         { "dhikrId": "dhikr.subhanallah", "targetCount": 33 },
@@ -18,7 +18,7 @@
     {
       "id": "routine.gunluk-istigfar-salavat",
       "name": "Günlük istiğfar ve salavat",
-      "description": "İstiğfar, salavat ve sınırsız kelime-i tevhid.",
+      "description": "İstiğfar, salavat ve kelime-i tevhid için örnek bir terkip. İlk iki adımdaki 100’er tekrar, Tekrar’ın önerdiği hedeflerdir.",
       "category": "istigfar",
       "language": "tr",
       "steps": [
