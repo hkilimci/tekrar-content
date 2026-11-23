@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "routine.namaz-sonrasi-tesbihat",
+      "name": "Namaz sonrası tesbihat",
+      "description": "Farz namazların ardından okunan kısa tesbihat.",
+      "category": "tesbihat",
+      "language": "tr",
+      "source": "Müslim, Mesâcid 135 ve 146",
+      "steps": [
+        { "dhikrId": "dhikr.estagfirullah", "targetCount": 3 },
+        { "dhikrId": "dhikr.subhanallah", "targetCount": 33 },
+        { "dhikrId": "dhikr.elhamdulillah", "targetCount": 33 },
+        { "dhikrId": "dhikr.allahu-ekber", "targetCount": 33 },
+        { "dhikrId": "dhikr.tevhid-tamamlama", "targetCount": 1 }
+      ]
+    },
+    {
+      "id": "routine.gunluk-istigfar-salavat",
+      "name": "Günlük istiğfar ve salavat",
+      "description": "İstiğfar, salavat ve sınırsız kelime-i tevhid.",
+      "category": "istigfar",
+      "language": "tr",
+      "steps": [
+        { "dhikrId": "dhikr.estagfirullah", "targetCount": 100 },
+        { "dhikrId": "dhikr.salavat", "targetCount": 100 },
+        { "dhikrId": "dhikr.la-ilahe-illallah", "targetCount": null }
+      ]
+    }
+  ]
+}

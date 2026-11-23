@@ -1,0 +1,93 @@
+{
+  "items": [
+    {
+      "id": "dhikr.subhanallah",
+      "name": "Sübhânallâh",
+      "description": "Namaz sonrası tesbihin ilk kelimesi.",
+      "category": "tesbihat",
+      "language": "tr",
+      "arabicText": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Sübhânallâh",
+      "meaning": "Allah her türlü eksiklikten uzaktır.",
+      "source": "Müslim, Mesâcid 146",
+      "repetitionCount": 33
+    },
+    {
+      "id": "dhikr.elhamdulillah",
+      "name": "Elhamdülillâh",
+      "description": "Namaz sonrası tesbihin ikinci kelimesi.",
+      "category": "tesbihat",
+      "language": "tr",
+      "arabicText": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Elhamdülillâh",
+      "meaning": "Hamd Allah'a mahsustur.",
+      "source": "Müslim, Mesâcid 146",
+      "repetitionCount": 33
+    },
+    {
+      "id": "dhikr.allahu-ekber",
+      "name": "Allâhü Ekber",
+      "description": "Namaz sonrası tesbihin üçüncü kelimesi.",
+      "category": "tesbihat",
+      "language": "tr",
+      "arabicText": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allâhü ekber",
+      "meaning": "Allah en büyüktür.",
+      "source": "Müslim, Mesâcid 146",
+      "repetitionCount": 33
+    },
+    {
+      "id": "dhikr.tevhid-tamamlama",
+      "name": "Tevhid ile tamamlama",
+      "description": "Tesbihatı tamamlayan tevhid cümlesi.",
+      "category": "tesbihat",
+      "language": "tr",
+      "arabicText": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "Lâ ilâhe illallâhü vahdehû lâ şerîke leh, lehü'l-mülkü ve lehü'l-hamdü ve hüve alâ külli şey'in kadîr.",
+      "meaning": "Allah'tan başka ilah yoktur. O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kâdirdir.",
+      "source": "Müslim, Mesâcid 146"
+    },
+    {
+      "id": "dhikr.la-ilahe-illallah",
+      "name": "Lâ ilâhe illallâh",
+      "description": "Kelime-i tevhid.",
+      "category": "tesbihat",
+      "language": "tr",
+      "arabicText": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+      "transliteration": "Lâ ilâhe illallâh",
+      "meaning": "Allah'tan başka ilah yoktur."
+    },
+    {
+      "id": "dhikr.estagfirullah",
+      "name": "Estağfirullâh",
+      "description": "Allah'tan bağışlanma dileme.",
+      "category": "istigfar",
+      "language": "tr",
+      "arabicText": "أَسْتَغْفِرُ اللَّهَ",
+      "transliteration": "Estağfirullâh",
+      "meaning": "Allah'tan bağışlanma dilerim.",
+      "source": "Müslim, Mesâcid 135"
+    },
+    {
+      "id": "dhikr.salavat",
+      "name": "Salavât-ı şerîfe",
+      "description": "Peygamber Efendimiz'e salât ve selâm.",
+      "category": "salavat",
+      "language": "tr",
+      "arabicText": "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ",
+      "transliteration": "Allâhümme salli alâ Muhammedin ve alâ âli Muhammed.",
+      "meaning": "Allah'ım! Muhammed'e ve Muhammed'in âline rahmet eyle."
+    },
+    {
+      "id": "dhikr.ihlas",
+      "name": "İhlâs Sûresi",
+      "description": "Kur'ân-ı Kerîm'in 112. sûresi.",
+      "category": "sure",
+      "language": "tr",
+      "arabicText": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+      "transliteration": "Kul hüvallâhü ehad. Allâhü's-samed. Lem yelid ve lem yûled. Ve lem yekün lehû küfüven ehad.",
+      "meaning": "De ki: O, Allah'tır, tektir. Allah sameddir (her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir). O doğurmamış ve doğurulmamıştır. Hiçbir şey O'na denk değildir.",
+      "source": "İhlâs, 112/1-4"
+    }
+  ]
+}

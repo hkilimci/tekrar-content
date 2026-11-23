@@ -1,0 +1,52 @@
+{
+  "format": "app.tekrar.catalog",
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "updatedAt": "2026-11-22T00:00:00Z",
+  "categories": [
+    {
+      "id": "tesbihat",
+      "names": {
+        "tr": "Tesbihat",
+        "en": "Tasbih",
+        "ar": "التسبيح"
+      }
+    },
+    {
+      "id": "istigfar",
+      "names": {
+        "tr": "İstiğfar",
+        "en": "Istighfar",
+        "ar": "الاستغفار"
+      }
+    },
+    {
+      "id": "salavat",
+      "names": {
+        "tr": "Salavat",
+        "en": "Salawat",
+        "ar": "الصلاة على النبي"
+      }
+    },
+    {
+      "id": "sure",
+      "names": {
+        "tr": "Sûreler",
+        "en": "Surahs",
+        "ar": "السور"
+      }
+    }
+  ],
+  "files": {
+    "dhikrs": {
+      "path": "dhikrs.json",
+      "bytes": 4054,
+      "sha256": "e69a17d57733e598896bb0fd60e233e53009acc7edade6fc7a6924a72cde868c"
+    },
+    "routines": {
+      "path": "routines.json",
+      "bytes": 1101,
+      "sha256": "d944e0bc5b3fe82e858ec878605b1709494371a26320ca02e6793bcbb0f006ac"
+    }
+  }
+}
