@@ -42,11 +42,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Stage the files the app downloads
+      - name: Stage catalog, privacy and support pages
         run: |
           mkdir site
           cp manifest.json dhikrs.json routines.json site/
           if [ -d media ]; then cp -r media site/media; fi
+          cp -R pages/. site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
