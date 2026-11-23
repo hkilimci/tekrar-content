@@ -48,6 +48,7 @@ jobs:
           cp manifest.json dhikrs.json routines.json site/
           if [ -d media ]; then cp -r media site/media; fi
           cp -R pages/. site/
+          python3 -I tools/localize_pages.py site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
