@@ -8,11 +8,26 @@
       "language": "tr",
       "source": "Müslim, Mesâcid, 135 (591) ve 146 (597a)",
       "steps": [
-        { "dhikrId": "dhikr.estagfirullah", "targetCount": 3 },
-        { "dhikrId": "dhikr.subhanallah", "targetCount": 33 },
-        { "dhikrId": "dhikr.elhamdulillah", "targetCount": 33 },
-        { "dhikrId": "dhikr.allahu-ekber", "targetCount": 33 },
-        { "dhikrId": "dhikr.tevhid-tamamlama", "targetCount": 1 }
+        {
+          "dhikrId": "dhikr.estagfirullah",
+          "targetCount": 3
+        },
+        {
+          "dhikrId": "dhikr.subhanallah",
+          "targetCount": 33
+        },
+        {
+          "dhikrId": "dhikr.elhamdulillah",
+          "targetCount": 33
+        },
+        {
+          "dhikrId": "dhikr.allahu-ekber",
+          "targetCount": 33
+        },
+        {
+          "dhikrId": "dhikr.tevhid-tamamlama",
+          "targetCount": 1
+        }
       ]
     },
     {
@@ -22,9 +37,63 @@
       "category": "istigfar",
       "language": "tr",
       "steps": [
-        { "dhikrId": "dhikr.estagfirullah", "targetCount": 100 },
-        { "dhikrId": "dhikr.salavat", "targetCount": 100 },
-        { "dhikrId": "dhikr.la-ilahe-illallah", "targetCount": null }
+        {
+          "dhikrId": "dhikr.estagfirullah",
+          "targetCount": 100
+        },
+        {
+          "dhikrId": "dhikr.salavat",
+          "targetCount": 100
+        },
+        {
+          "dhikrId": "dhikr.la-ilahe-illallah",
+          "targetCount": null
+        }
+      ]
+    },
+    {
+      "id": "routine.vesveseden-korunmak",
+      "name": "Vesveseden korunmak için",
+      "description": "Allah’a sığınma ve tevekkül amacıyla düzenlenmiş örnek bir terkip. Sıralama ve tekrar sayıları paylaşılan terkipten alınmıştır; bu bütünün ve sayıların dinî olarak belirlenmiş olduğu doğrulanmamıştır.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "source": "Haşr 59/23; Tevbe 9/51, 129 (bölüm); Mü’minûn 23/97 (bölüm), 98; Sâffât 37/7; Fussilet 41/36; Felak 113/1–5; Tirmizî 3528; Ebû Dâvûd 3893 (farklı lafız).",
+      "steps": [
+        {
+          "dhikrId": "dhikr.el-muheymin",
+          "targetCount": 100,
+          "soundOn": true
+        },
+        {
+          "dhikrId": "dhikr.tevbe-51",
+          "targetCount": 7,
+          "soundOn": true
+        },
+        {
+          "dhikrId": "dhikr.tevbe-129-hasbiyallah",
+          "targetCount": 7,
+          "soundOn": true
+        },
+        {
+          "dhikrId": "dhikr.muminun-97-98-saffat-7",
+          "targetCount": 3,
+          "soundOn": true
+        },
+        {
+          "dhikrId": "dhikr.fussilet-36",
+          "targetCount": 7,
+          "soundOn": true
+        },
+        {
+          "dhikrId": "dhikr.felak",
+          "targetCount": 7,
+          "soundOn": true
+        },
+        {
+          "dhikrId": "dhikr.korku-aninda-siginma",
+          "targetCount": 7,
+          "soundOn": true
+        }
       ]
     }
   ]

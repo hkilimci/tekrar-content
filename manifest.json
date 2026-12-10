@@ -1,8 +1,8 @@
 {
   "format": "app.tekrar.catalog",
   "schemaVersion": 1,
-  "contentVersion": 2,
-  "updatedAt": "2026-11-23T10:14:45Z",
+  "contentVersion": 3,
+  "updatedAt": "2026-12-10T21:35:00Z",
   "categories": [
     {
       "id": "tesbihat",
@@ -35,18 +35,26 @@
         "en": "Surahs",
         "ar": "السور"
       }
+    },
+    {
+      "id": "korunma-dualari",
+      "names": {
+        "tr": "Korunma Duaları",
+        "en": "Protection Prayers",
+        "ar": "أدعية التحصين"
+      }
     }
   ],
   "files": {
     "dhikrs": {
       "path": "dhikrs.json",
-      "bytes": 4239,
-      "sha256": "abd5267876335d401b842f6011f4d7305f8a1cad2eda705f346652b878701ee9"
+      "bytes": 10086,
+      "sha256": "c6ba182799b6a72a896e1d0bc88b847f30fba89878e25f305d7900ed27a894b5"
     },
     "routines": {
       "path": "routines.json",
-      "bytes": 1297,
-      "sha256": "cc4a01915bb6e5768b788c70932ed5950671892f93e80def310184089ae3f363"
+      "bytes": 2995,
+      "sha256": "00b09063928b25a8fea4ecd3509951b40587ff3a6697d9190e8f8c6a2cc14920"
     }
   }
 }

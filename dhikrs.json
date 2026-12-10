@@ -90,6 +90,83 @@
       "transliteration": "Kul hüvellâhü ehad. Allâhüssamed. Lem yelid ve lem yûled. Ve lem yekün lehû küfüven ehad.",
       "meaning": "De ki: O, Allah'tır, tektir. Allah sameddir (her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir). O doğurmamış ve doğurulmamıştır. Hiçbir şey O'na denk değildir.",
       "source": "Kur'ân-ı Kerîm, İhlâs 112/1–4"
+    },
+    {
+      "id": "dhikr.el-muheymin",
+      "name": "El-Müheymin",
+      "description": "Allah’ın el-Müheymin ismiyle dua.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "arabicText": "يَا مُهَيْمِنُ",
+      "transliteration": "Yâ Müheymin.",
+      "meaning": "Her şeyi gözeten, koruyan ve denetleyen Allah'a sesleniş.",
+      "source": "Kur’ân-ı Kerîm, Haşr 59/23 (el-Müheymin ismi)"
+    },
+    {
+      "id": "dhikr.tevbe-51",
+      "name": "Tevbe Sûresi 51. âyet",
+      "description": "Allah’a tevekkül hakkında âyet.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "arabicText": "قُلْ لَنْ يُصِيبَنَا إِلَّا مَا كَتَبَ اللَّهُ لَنَا هُوَ مَوْلَانَا وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+      "transliteration": "Kul len yusîbenâ illâ mâ keteballâhu lenâ, hüve mevlânâ ve alallâhi felyetevekkelil mü’minûn.",
+      "meaning": "De ki: Allah’ın bizim için yazdığından başka hiçbir şey başımıza gelmez. O bizim mevlâmızdır. Müminler yalnız Allah’a güvenip dayansınlar.",
+      "source": "Kur’ân-ı Kerîm, Tevbe 9/51"
+    },
+    {
+      "id": "dhikr.tevbe-129-hasbiyallah",
+      "name": "Hasbiyallâh (Tevbe 129)",
+      "description": "Tevbe sûresinin 129. âyetinden dua bölümü.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "arabicText": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+      "transliteration": "Hasbiyallâhu lâ ilâhe illâ hüve, aleyhi tevekkeltü ve hüve rabbül arşil azîm.",
+      "meaning": "Allah bana yeter. O’ndan başka ilâh yoktur. O’na tevekkül ettim. O, büyük arşın Rabbidir.",
+      "source": "Kur’ân-ı Kerîm, Tevbe 9/129 (Hasbiyallâh ile başlayan bölüm)"
+    },
+    {
+      "id": "dhikr.muminun-97-98-saffat-7",
+      "name": "Mü’minûn 97–98 ve Sâffât 7",
+      "description": "İki farklı sûreden seçilmiş âyet ve dua bölümleri.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "arabicText": "رَبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ ۝ وَأَعُوذُ بِكَ رَبِّ أَنْ يَحْضُرُونِ ۝ وَحِفْظًا مِنْ كُلِّ شَيْطَانٍ مَارِدٍ",
+      "transliteration": "Rabbi eûzü bike min hemezâtiş şeyâtîn. Ve eûzü bike rabbi en yahdurûn. Ve hıfzan min külli şeytânin mârid.",
+      "meaning": "Rabbim! Şeytanların kışkırtmalarından sana sığınırım. Rabbim! Onların yanımda bulunmalarından da sana sığınırım. Ve her türlü azgın şeytana karşı koruma olarak.",
+      "source": "Kur’ân-ı Kerîm, Mü’minûn 23/97 (dua bölümü), 23/98; Sâffât 37/7"
+    },
+    {
+      "id": "dhikr.fussilet-36",
+      "name": "Fussilet Sûresi 36. âyet",
+      "description": "Şeytanın kışkırtmalarına karşı Allah’a sığınma.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "arabicText": "وَإِمَّا يَنْزَغَنَّكَ مِنَ الشَّيْطَانِ نَزْغٌ فَاسْتَعِذْ بِاللَّهِ إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ",
+      "transliteration": "Ve immâ yenzeğanneke mineş şeytâni nezğun festeiz billâh, innehû hüves semîul alîm.",
+      "meaning": "Şeytandan gelen bir dürtü seni kışkırtırsa Allah’a sığın. Şüphesiz O, her şeyi işiten ve bilendir.",
+      "source": "Kur’ân-ı Kerîm, Fussilet 41/36"
+    },
+    {
+      "id": "dhikr.felak",
+      "name": "Felak Sûresi",
+      "description": "Kur’ân-ı Kerîm’in 113. sûresi.",
+      "category": "sure",
+      "language": "tr",
+      "arabicText": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِنْ شَرِّ مَا خَلَقَ ۝ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "transliteration": "Kul eûzü birabbil felak. Min şerri mâ halak. Ve min şerri ğâsikın izâ vekab. Ve min şerrin neffâsâti fil ukad. Ve min şerri hâsidin izâ hased.",
+      "meaning": "De ki: Yarattıklarının kötülüğünden, karanlığı çöktüğünde gecenin kötülüğünden, düğümlere üfleyenlerin kötülüğünden ve kıskandığında kıskanç kişinin kötülüğünden sabah aydınlığının Rabbine sığınırım.",
+      "source": "Kur’ân-ı Kerîm, Felak 113/1–5"
+    },
+    {
+      "id": "dhikr.korku-aninda-siginma",
+      "name": "Korku anında Allah’a sığınma duası",
+      "description": "Korku anında okunan dua; rivayetin sıhhat değerlendirmeleri farklıdır.",
+      "category": "korunma-dualari",
+      "language": "tr",
+      "arabicText": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
+      "transliteration": "Eûzü bi kelimâtillâhit tâmmeti min ğadabihî ve ikâbihî ve şerri ibâdihî ve min hemezâtiş şeyâtîni ve en yahdurûn.",
+      "meaning": "Allah’ın eksiksiz kelimelerine; O’nun gazabından, cezasından, kullarının kötülüğünden, şeytanların kışkırtmalarından ve yanımda bulunmalarından sığınırım.",
+      "source": "Tirmizî, Deavât, 3528 (metin; hasen garîb / Darussalam: zayıf); Ebû Dâvûd, Tıb 19 (3893, ikâbihî ibaresi olmadan)"
     }
   ]
 }

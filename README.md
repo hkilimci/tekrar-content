@@ -9,6 +9,8 @@ Bu depo, Tekrar uygulamasının **Hazır İçerikler** ekranındaki zikir ve ter
 - Kısa salavat, Buhârî’deki salât duasının başlangıcıdır. Günlük terkipteki 100’er tekrar uygulamanın önerdiği hedeflerdir. [Sahîh-i Buhârî 6357](https://sunnah.com/bukhari:6357)
 - Kelime-i tevhid Muhammed sûresinin 19. âyetinde geçer. İhlâs kaydı sûrenin dört âyetini içerir. [Muhammed 47/19](https://kuran.diyanet.gov.tr/tefsir/Muhammed-suresi/4564/19-ayet-tefsiri) · [İhlâs 112](https://kuran.diyanet.gov.tr/tefsir/sure/112)
 
+- Vesveseden korunmak için örnek terkip: [Haşr 59/23](https://quran.com/59/23), [Tevbe 9/51](https://quran.com/9/51), [Tevbe 9/129](https://quran.com/9/129) (dua bölümü), [Mü’minûn 23/97–98](https://quran.com/23/97-98) (97. âyetin dua bölümü), [Sâffât 37/7](https://quran.com/37/7), [Fussilet 41/36](https://quran.com/41/36), [Felak 113](https://quran.com/al-falaq). Son dua [Tirmizî 3528](https://sunnah.com/tirmidhi:3528) lafzıyla verilmiştir (Tirmizî: hasen garîb; Darussalam: zayıf); [Ebû Dâvûd 3893](https://sunnah.com/abudawud:3893) rivayetinde `ve ikâbihî` yoktur. Terkibin sırası ve 100/7/3 tekrar hedefleri paylaşılan içerikten alınmıştır; bir bütün olarak hadisle sabit oldukları doğrulanmamıştır. Kitap sayfası görselleri yayın hakları teyit edilmediğinden eklenmemiştir. Türkçe anlamlar sadeleştirilerek yeniden ifade edilmiştir.
+
 ```
 tekrar-content/
 ├── manifest.json     sürüm, kategoriler, içerik dosyalarının boyutu ve SHA-256 özeti
