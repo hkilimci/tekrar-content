@@ -63,7 +63,10 @@ class CatalogValidation(unittest.TestCase):
 
     def test_routine_rules(self):
         def break_routines(document):
-            first, second = document["items"]
+            # Target the intended fixtures by stable ID, independent of catalog size and order.
+            by_id = {item["id"]: item for item in document["items"]}
+            first = by_id["routine.namaz-sonrasi-tesbihat"]
+            second = by_id["routine.gunluk-istigfar-salavat"]
             first["steps"][0]["dhikrId"] = "dhikr.yok"
             second["steps"][0]["targetCount"] = None
             del second["steps"][2]["targetCount"]
